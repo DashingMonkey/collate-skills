@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-13T15:15:00Z",
+  "skills": [
+    {
+      "id": "official/dm-code-review",
+      "tier": "official",
+      "version": "1.0.0",
+      "name": {
+        "zh-CN": "结构化多档代码审查",
+        "en": "Structured Multi-Tier Code Review"
+      },
+      "description": {
+        "zh-CN": "多档路由结构化代码审查规则：涵盖变更意图识别、逻辑流梳理、多视角问题排查、高危发现逐条核实与降噪收敛，适用于日常 Diff、分支 PR 与整仓审查。",
+        "en": "Multi-tier structured code review methodology covering change intent reconstruction, logic flow mapping, multi-perspective defect hunting, critical finding verification, and noise reduction."
+      },
+      "author": "DashingMonkey",
+      "license": "MIT",
+      "tags": ["architecture", "performance", "security", "testing"],
+      "gitUrl": "https://github.com/DashingMonkey/dm-skills",
+      "gitRef": "main",
+      "subpath": "dm-code-review",
+      "homepage": "https://github.com/DashingMonkey/dm-skills/tree/main/dm-code-review",
+      "caps": ["readonly", "subagent"],
+      "requires": [],
+      "minAppVersion": "1.4.0"
+    },
+    {
+      "id": "official/dm-security-review",
+      "tier": "official",
+      "version": "1.0.0",
+      "name": {
+        "zh-CN": "专项代码安全审计",
+        "en": "Focused Code Security Audit"
+      },
+      "description": {
+        "zh-CN": "面向变更集的专项安全审计规则：聚焦五大高危漏洞面与源到汇（Source-to-Sink）可利用性验证，严格执行 0.8 置信度门槛以过滤误报。",
+        "en": "Focused diff security auditing covering five core vulnerability surfaces with source-to-sink exploitability tracing and a strict 0.8 confidence threshold to eliminate false positives."
+      },
+      "author": "DashingMonkey",
+      "license": "MIT",
+      "tags": ["security", "backend"],
+      "gitUrl": "https://github.com/DashingMonkey/dm-skills",
+      "gitRef": "main",
+      "subpath": "dm-security-review",
+      "homepage": "https://github.com/DashingMonkey/dm-skills/tree/main/dm-security-review",
+      "caps": ["readonly"],
+      "requires": [],
+      "minAppVersion": "1.4.0"
+    },
+    {
+      "id": "community/cloudflare-security-audit",
+      "tier": "community",
+      "name": {
+        "zh-CN": "Cloudflare 安全漏洞审计",
+        "en": "Cloudflare Security Audit"
+      },
+      "description": {
+        "zh-CN": "Cloudflare 开源的源码优先安全审计工作流：围绕真实信任边界、典型攻击类、状态生命周期竞态与入口点权限一致性排查可验证漏洞。",
+        "en": "Cloudflare's open-source, source-first security audit workflow targeting real trust-boundary violations, attack classes, state lifecycle races, and entry-point authorization gaps."
+      },
+      "author": "Cloudflare",
+      "license": "MIT",
+      "tags": ["security", "backend", "architecture"],
+      "gitUrl": "https://github.com/cloudflare/security-audit-skill",
+      "gitRef": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
+      "commitSha": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
+      "subpath": "skills/security-audit",
+      "homepage": "https://github.com/cloudflare/security-audit-skill/tree/b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6/skills/security-audit",
+      "caps": ["readonly", "subagent", "bash"],
+      "requires": [],
+      "minAppVersion": "1.4.0"
+    },
+    {
+      "id": "community/trailofbits-differential-review",
+      "tier": "community",
+      "name": {
+        "zh-CN": "Trail of Bits 差分安全审查",
+        "en": "Trail of Bits Differential Security Review"
+      },
+      "description": {
+        "zh-CN": "安全研究机构 Trail of Bits 出品的 PR/Diff 差分安全审查规则：按风险分级聚焦认证、加密与外部调用，评估影响面、历史回归与测试覆盖缺口。",
+        "en": "Security-focused PR and diff review methodology from Trail of Bits featuring risk-first triage, blast-radius analysis, git regression checks, and test coverage auditing."
+      },
+      "author": "Trail of Bits",
+      "license": "CC-BY-SA-4.0",
+      "tags": ["security", "architecture", "backend"],
+      "gitUrl": "https://github.com/trailofbits/skills",
+      "gitRef": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "commitSha": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "subpath": "plugins/differential-review/skills/differential-review",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/differential-review/skills/differential-review",
+      "caps": ["readonly", "write", "bash"],
+      "requires": [],
+      "minAppVersion": "1.4.0"
+    },
+    {
+      "id": "community/vercel-react-best-practices",
+      "tier": "community",
+      "version": "1.0.0",
+      "name": {
+        "zh-CN": "Vercel React 性能最佳实践",
+        "en": "Vercel React Best Practices"
+      },
+      "description": {
+        "zh-CN": "Vercel 工程团队维护的 React 与 Next.js 性能审查规则集：覆盖 8 大优先级分类共 70 条实践，重点排查异步瀑布流、包体积膨胀与无效重渲染。",
+        "en": "React and Next.js performance review guidelines maintained by Vercel Engineering, covering 70 prioritized rules across 8 categories including waterfalls, bundle size, and re-renders."
+      },
+      "author": "Vercel",
+      "license": "MIT",
+      "tags": ["frontend", "typescript", "performance"],
+      "gitUrl": "https://github.com/vercel-labs/agent-skills",
+      "gitRef": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "commitSha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "subpath": "skills/react-best-practices",
+      "homepage": "https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices",
+      "caps": ["readonly"],
+      "requires": [],
+      "minAppVersion": "1.4.0"
+    },
+    {
+      "id": "community/supabase-postgres-best-practices",
+      "tier": "community",
+      "version": "1.1.1",
+      "name": {
+        "zh-CN": "Supabase Postgres 最佳实践",
+        "en": "Supabase Postgres Best Practices"
+      },
+      "description": {
+        "zh-CN": "Supabase 维护的 PostgreSQL 审查与优化指南：覆盖表结构与迁移、索引策略、慢查询与锁竞争、连接池管理以及行级安全（RLS）策略审查。",
+        "en": "PostgreSQL review and optimization guidelines maintained by Supabase covering schema design, migrations, indexing, query performance, locking, connection pooling, and Row-Level Security (RLS)."
+      },
+      "author": "Supabase",
+      "license": "MIT",
+      "tags": ["database", "performance", "security", "backend"],
+      "gitUrl": "https://github.com/supabase/agent-skills",
+      "gitRef": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "commitSha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "subpath": "skills/supabase-postgres-best-practices",
+      "homepage": "https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase-postgres-best-practices",
+      "caps": ["readonly"],
+      "requires": [],
+      "minAppVersion": "1.4.0"
+    },
+    {
+      "id": "community/sentry-code-review",
+      "tier": "community",
+      "name": {
+        "zh-CN": "Sentry 工程代码审查清单",
+        "en": "Sentry Engineering Code Review"
+      },
+      "description": {
+        "zh-CN": "Sentry 团队的通用工程代码审查清单：重点检查运行时异常、O(n²)/N+1 性能退化、破坏性兼容变更、副作用、安全缺口与测试覆盖率。",
+        "en": "Sentry's engineering code review checklist focusing on runtime errors, O(n²)/N+1 performance regressions, unintended side effects, backwards compatibility, security, and test coverage."
+      },
+      "author": "Sentry",
+      "license": "Apache-2.0",
+      "tags": ["architecture", "performance", "testing", "security"],
+      "gitUrl": "https://github.com/getsentry/skills",
+      "gitRef": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commitSha": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "subpath": "skills/code-review",
+      "homepage": "https://github.com/getsentry/skills/tree/c6bfe453920f579a497019f3b03e8adbf182c32d/skills/code-review",
+      "caps": ["readonly"],
+      "requires": [],
+      "minAppVersion": "1.4.0"
+    },
+    {
+      "id": "community/sentry-security-review",
+      "tier": "community",
+      "name": {
+        "zh-CN": "Sentry OWASP 安全代码审查",
+        "en": "Sentry OWASP Security Review"
+      },
+      "description": {
+        "zh-CN": "基于 OWASP Cheat Sheet Series 的系统化安全代码审查：聚焦注入、XSS、认证鉴权与加密缺陷，结合全仓数据流上下文仅报告高置信度可利用漏洞。",
+        "en": "Systematic security code review grounded in the OWASP Cheat Sheet Series, tracing data flow across the codebase to report only high-confidence exploitable injection, XSS, auth, and crypto flaws."
+      },
+      "author": "Sentry",
+      "license": "Apache-2.0",
+      "tags": ["security", "backend", "frontend"],
+      "gitUrl": "https://github.com/getsentry/skills",
+      "gitRef": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commitSha": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "subpath": "skills/security-review",
+      "homepage": "https://github.com/getsentry/skills/tree/c6bfe453920f579a497019f3b03e8adbf182c32d/skills/security-review",
+      "caps": ["readonly", "bash"],
+      "requires": [],
+      "minAppVersion": "1.4.0"
+    },
+    {
+      "id": "community/sentry-gha-security-review",
+      "tier": "community",
+      "name": {
+        "zh-CN": "GitHub Actions 工作流安全审查",
+        "en": "GitHub Actions Security Review"
+      },
+      "description": {
+        "zh-CN": "面向 .github/workflows 的 CI/CD 安全审计规则：针对真实攻击模式排查 Pwn Request、表达式注入、密钥窃取与供应链投毒风险。",
+        "en": "Exploitation-focused CI/CD security audit for .github/workflows covering pwn requests, expression injection, credential theft, and GitHub Actions supply-chain attacks."
+      },
+      "author": "Sentry",
+      "license": "Apache-2.0",
+      "tags": ["security", "devops"],
+      "gitUrl": "https://github.com/getsentry/skills",
+      "gitRef": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commitSha": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "subpath": "skills/gha-security-review",
+      "homepage": "https://github.com/getsentry/skills/tree/c6bfe453920f579a497019f3b03e8adbf182c32d/skills/gha-security-review",
+      "caps": ["readonly", "bash"],
+      "requires": [],
+      "minAppVersion": "1.4.0"
+    }
+  ]
+}
