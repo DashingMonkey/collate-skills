@@ -1,53 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T15:15:00Z",
+  "updatedAt": "2026-12-13T16:00:00Z",
   "skills": [
-    {
-      "id": "official/dm-code-review",
-      "tier": "official",
-      "version": "1.0.0",
-      "name": {
-        "zh-CN": "结构化多档代码审查",
-        "en": "Structured Multi-Tier Code Review"
-      },
-      "description": {
-        "zh-CN": "多档路由结构化代码审查规则：涵盖变更意图识别、逻辑流梳理、多视角问题排查、高危发现逐条核实与降噪收敛，适用于日常 Diff、分支 PR 与整仓审查。",
-        "en": "Multi-tier structured code review methodology covering change intent reconstruction, logic flow mapping, multi-perspective defect hunting, critical finding verification, and noise reduction."
-      },
-      "author": "DashingMonkey",
-      "license": "MIT",
-      "tags": ["architecture", "performance", "security", "testing"],
-      "gitUrl": "https://github.com/DashingMonkey/dm-skills",
-      "gitRef": "main",
-      "subpath": "dm-code-review",
-      "homepage": "https://github.com/DashingMonkey/dm-skills/tree/main/dm-code-review",
-      "caps": ["readonly", "subagent"],
-      "requires": [],
-      "minAppVersion": "1.4.0"
-    },
-    {
-      "id": "official/dm-security-review",
-      "tier": "official",
-      "version": "1.0.0",
-      "name": {
-        "zh-CN": "专项代码安全审计",
-        "en": "Focused Code Security Audit"
-      },
-      "description": {
-        "zh-CN": "面向变更集的专项安全审计规则：聚焦五大高危漏洞面与源到汇（Source-to-Sink）可利用性验证，严格执行 0.8 置信度门槛以过滤误报。",
-        "en": "Focused diff security auditing covering five core vulnerability surfaces with source-to-sink exploitability tracing and a strict 0.8 confidence threshold to eliminate false positives."
-      },
-      "author": "DashingMonkey",
-      "license": "MIT",
-      "tags": ["security", "backend"],
-      "gitUrl": "https://github.com/DashingMonkey/dm-skills",
-      "gitRef": "main",
-      "subpath": "dm-security-review",
-      "homepage": "https://github.com/DashingMonkey/dm-skills/tree/main/dm-security-review",
-      "caps": ["readonly"],
-      "requires": [],
-      "minAppVersion": "1.4.0"
-    },
     {
       "id": "community/cloudflare-security-audit",
       "tier": "community",
